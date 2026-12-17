@@ -1,4 +1,3 @@
-[README_1차_항공사.md](https://github.com/user-attachments/files/36508581/README_1._.md)
 
 # 항공사 고객 만족도 예측
 
